@@ -12,4 +12,5 @@ Steps to install:
 2. Open the downloaded file.
 3. Allow installation.
 
-You may be asked to enable installing unknown sources for the app you used to open the apk file.
+* You may be asked to enable installing unknown sources for the app you used to open the apk file.
+* Play Protect may block installation even if you enable installing unknown sources. In that case you will have to open Google Play app, go to settings, go to Play Protect and disable it. After installation you can enable it again.
