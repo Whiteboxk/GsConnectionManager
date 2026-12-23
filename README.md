@@ -1,5 +1,5 @@
 # GsConnectionManager
-This project is a Gesture Suite plug in that helps Gesture Suite change the wifi state for devices running Android 10 and above and the state of bluetooth for devices running Android 13 and above
+This project is a Gesture Suite plug in that helps Gesture Suite change the wifi state for devices running Android 10 and above,  the state of bluetooth for devices running Android 13 and above, and the state of Wifi Hot Spot in newer android versions.
 
 Google has restricted developers to only upload apps that target Android 13 and above. At the same time Google blocked apps that target Android 10 and above from changing the wifi state and apps that target earlier than Android 13 from changing the bluetooth state. That is why it's not possible for Gesture Suite to change the wifi state on its own. 
 
